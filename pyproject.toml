@@ -14,8 +14,8 @@ repository = "https://github.com/d3b-center/fw-gear-extract-slide-metadata"
 [tool.poetry.dependencies]
 python = "^3.9"
 openslide-python = "1.2.0"
-flywheel-gear-toolkit = "^0.6"
-flywheel-sdk = "^16.0.0"
+flywheel-gear-toolkit = "^0.6.22"
+flywheel-sdk = "^21.1"
 fw-core-client = "^1.0.2"
 
 [build-system]
