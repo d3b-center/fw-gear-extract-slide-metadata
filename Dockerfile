@@ -1,4 +1,4 @@
-FROM python:3.9.7-slim-buster
+FROM python:3.12-slim
 
 ENV FLYWHEEL="/flywheel/v0"
 WORKDIR ${FLYWHEEL}
@@ -8,7 +8,6 @@ RUN apt-get update \
 && apt-get clean
 
 RUN apt-get install openslide-tools --yes
-RUN apt-get install python-openslide --yes
 
 # Install main deps
 RUN pip install poetry
